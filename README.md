@@ -2,7 +2,7 @@
 
 ### AI Financial Readiness and Empowerment Assistant for Women in India
 
-**Project Category:** Artificial Intelligence | Financial Literacy | Women's Empowerment
+**Project Category:** Artificial Intelligence | Financial Literacy | Women's Empowerment   
 
 ## 1. About the Project
 
@@ -109,7 +109,19 @@ The project is currently in its early planning and documentation stage. Developm
 
 **Fellowship:** AICW LinkedIn Fellowship – Cohort 2.0
 
-**Repository:** Public GitHub Project Repository
+**Repository:** Public GitHub Project Repository 
+
+ ## 11. Project Links
+
+**Live Website:** https://she-ready-ai.ai.studio
+
+**GitHub Repository:** https://github.com/garimarajput1701/SHE-READY-AI
+
+**Project Presentation:** Available in the `07_Project_Presentation` folder.
+
+**Project Demonstration Video:** To be added after recording and confirmation of the fellowship requirements.
+
+
 
 
 
