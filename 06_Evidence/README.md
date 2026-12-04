@@ -29,4 +29,9 @@ The prototype will be evaluated through:
 
 Only genuine screenshots and actual testing results will be uploaded.
 
-Features that are still under development will not be presented as completed.
+Features that are still under development will not be presented as completed.  
+## Project Demonstration Video
+
+The final project demonstration video, including the verbal explanation, is available here:
+
+[Watch SHE-READY AI Project Demonstration] https://drive.google.com/file/d/1Q7pTT2KIwLqbioOO3JWFL1mt7yGBj2O1/view?usp=drive_link 
