@@ -2,36 +2,36 @@
 
 ## Purpose
 
-This folder will contain genuine evidence of project development, implementation and testing.
+This folder contains genuine evidence of the SHE-READY AI project, including website interface screenshots and supporting project evidence.
 
-## Planned Evidence
+## Available Website Screenshots
 
-1. Project documentation screenshots.
-2. Chatbot development screenshots.
-3. Website interface screenshots.
-4. Knowledge-base preparation.
-5. Quiz testing.
-6. Scam-awareness testing.
-7. User feedback and evaluation.
+- `home.png` – Homepage.
+- `learn.png` – LEARN module.
+- `asses.png` – ASSESS module.
+- `protect.png` – PROTECT module.
+- `prepare.png` – PREPARE module.
 
-## Testing Approach
+Additional evidence images and repository screenshots are also stored in this folder.
 
-The prototype will be evaluated through:
+## Evidence and Testing Status
 
-- Response accuracy.
-- Clarity of explanations.
-- Ease of navigation.
-- Quiz performance.
-- Scam-awareness scenario understanding.
-- Voluntary user feedback.
+The screenshots document the current website prototype and project materials. They do not, by themselves, establish that all module functions, chatbot responses, or backend integrations have been tested.
 
-## Important Note
+User testing, response-accuracy evaluation, quiz testing and impact evaluation remain pending unless separately documented with genuine results.
 
-Only genuine screenshots and actual testing results will be uploaded.
+Only genuine screenshots and actual testing results should be presented. Features that are still under development must not be described as completed.
 
-Features that are still under development will not be presented as completed.  
 ## Project Demonstration Video
 
-The final project demonstration video, including the verbal explanation, is available here:
+The recorded project demonstration includes a verbal explanation.
 
-[Watch SHE-READY AI Project Demonstration] https://drive.google.com/file/d/1Q7pTT2KIwLqbioOO3JWFL1mt7yGBj2O1/view?usp=drive_link 
+[Watch the SHE-READY AI Project Demonstration](https://drive.google.com/file/d/1Q7pTT2KIwLqbioOO3JWFL1mt7yGBj2O1/view?usp=drive_link)
+
+**Access check:** The Google Drive link must be tested in a signed-out or incognito browser before final submission to confirm that viewers with the link can access it.
+
+## Pending Evidence
+
+- Combined project screenshots PDF.
+- Genuine user-testing or evaluation evidence, if testing is conducted.
+- Additional implementation evidence, only where available.
